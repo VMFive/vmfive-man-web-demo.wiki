@@ -22,4 +22,4 @@ This document details the process of integrating VMFive Ads on your website. If 
 
 * Direct Integration on website
 * DoubleClick for Publisher
-* Asychronized Ad Serving
+* Custom Ad Service
