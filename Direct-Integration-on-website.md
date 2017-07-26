@@ -4,7 +4,7 @@ This section only applies to publishers insert VMFive's ad tag in their website 
 
 # Choose Format
 
-* [[Native Video|## Native Video]]
+* [[Native Video|native-video]]
 * Top Video
 * Interstitial
 * Impressive
