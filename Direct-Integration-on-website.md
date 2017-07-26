@@ -5,10 +5,10 @@ This section only applies to publishers insert VMFive's ad tag in their website 
 # Choose Format
 
 - [Native Video](#native-video)
-* Top Video
-* Interstitial
-* Impressive
-* Vertical Video
+- [Top Video](#top-video)
+- [Interstitial](#interstitial)
+- [Impressive](#impressive)
+- [Vertical Video](#vertical-video)
 
 ## Native Video
 
