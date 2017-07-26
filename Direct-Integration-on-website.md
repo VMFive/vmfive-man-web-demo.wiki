@@ -11,6 +11,7 @@ This section only applies to publishers insert VMFive's ad tag in their website 
 - [Vertical Video](#vertical-video)
 
 ## Native Video
+    (need image)
 
 
 ## Top Video
