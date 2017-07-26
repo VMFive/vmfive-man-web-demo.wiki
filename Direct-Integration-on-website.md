@@ -24,6 +24,7 @@ Please put the sample code below in the position you want to show it
     <script src="https://man.vm5apis.com/dist/adn-web-sdk.js"></script>
     <vmfive-ad-unit placement-id="59771821098e61b339cc72be" ad-type='video-native'></vmfive-ad-unit>
 
+Demo page (mobile only): [Native Video Demo](http://ads.vmfive.com/demos/simple.html) 
 
 ## Top Video
 
