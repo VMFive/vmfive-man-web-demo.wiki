@@ -60,7 +60,7 @@ Place the JavaScript tag below on your site in the head or body section. **(Do n
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp"></script>
 ```
 
-Before putting the sample code below into DFP Creative. Please follow the instructions in [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
+Before putting the sample code below into DFP Creative. Please follow the instructions in [Get Ad Slot ID](#get-ad-slot-id) and [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
 
 ```
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp-creative"></script>
@@ -100,7 +100,7 @@ Place the JavaScript tag below on your site in the head or body section. **(Do n
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp"></script>
 ```
 
-Before putting the sample code below into DFP Creative. Please follow the instructions in  [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
+Before putting the sample code below into DFP Creative. Please follow the instructions in [Get Ad Slot ID](#get-ad-slot-id) and [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
 
 ```
  <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp-creative"></script>
@@ -129,7 +129,7 @@ Place the JavaScript tag below on your site in the head or body section. **(Do n
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp"></script>
 ```
 
-Before putting the sample code below into DFP Creative. Please follow the instructions in [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
+Before putting the sample code below into DFP Creative. Please follow the instructions in [Get Ad Slot ID](#get-ad-slot-id) and [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
 
 ```
  <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp-creative"></script>
