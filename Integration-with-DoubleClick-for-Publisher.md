@@ -6,9 +6,9 @@ This section will introduce how to served VMFive Ads through DoubleClick for Pub
 
 - [How to use DFP to serve VMFive Ads](#how-to-use-dfp-to-serve-vmfive-ads)
   - [Create AdUnit](#create-adunit)
-    - [Get Ad Slot ID](#get-ad-slot-id)
   - [Deliver VMFive Ads](#deliver-vmfive-ads)
 - [Supported Format](#supported-format)
+- [Get Ad Slot ID](#get-ad-slot-id)
 
 
 
@@ -20,55 +20,37 @@ This section will introduce how to served VMFive Ads through DoubleClick for Pub
 
 1. Sign in DFP and go to **Inventory** page
 
-   ​
-
 2. Choose **New ad unit** and select ad unit's level
 
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_1.png]]
 
 3. Input the **Code (Unique ID)** you want and filled the optional field you need
 
-   ​
-
 4. Choose default size provided by DFP or input your own custom size if it was not in the list
 
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_2.png]]
 
 5. **Save**
 
-   ​
-
 6. Click **Generate Tags** to get your Google Publisher Tag (GPT)
 
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_3.png]]
 
-7. ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_4.png]]
 
-### Get Ad Slot ID
+7. Enable **Enable single request** and **Collapse empty divs**
 
-Currently, we have to use some special ways to support specific formats. To integrate those formats, you have to set your Ad Slot IDs of Ad Units in VMFive's DFP creative code.
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_5.png]]
 
-You could find Ad Slot IDs on your site or in the GPT generator
+8. Get your **GPT code**
 
-1. On your site, you could find the Ad Slot ID int the integrated GPT code
-
-   ​
-
-2. In Ad Unit's GPT generator, you could find the Ad Slot ID in GPT code
-
-### How to complete Ad Tag with your Ad Slot ID
-
-In some specific formats, we have to filled **slotIds** with the Ad Slot IDs of the Ad Units you want to target.
-
-
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_6.png]]
 
 ## Deliver VMFive Ads
 
 1. Sign in DFP and go to **Delivery** page
 
-   ​
-
-2. Click New Order
+2. Choose Order from left menu and click **New Order**
 
    ​
 
@@ -76,7 +58,7 @@ In some specific formats, we have to filled **slotIds** with the Ad Slot IDs of 
 
    ​
 
-4. Input the name of **Line Item**
+4. Input the **Name of Line Item** and start setting your line item
 
    ​
 
@@ -84,7 +66,9 @@ In some specific formats, we have to filled **slotIds** with the Ad Slot IDs of 
 
    ​
 
-6. Set your delivery type, start time, end time, price, etc
+6. Set your **Delivery Type**, **Start Time**, **End Time**, **Price**, etc
+
+   You could also check the reference from DFP to set your line item :[Create a line item](https://support.google.com/dfp_premium/answer/82236?hl=en)
 
    ​
 
@@ -92,6 +76,14 @@ In some specific formats, we have to filled **slotIds** with the Ad Slot IDs of 
    ​
 
 8. Click **Save**
+
+   ​
+
+9. ​
+
+
+
+
 
 
 
@@ -120,6 +112,8 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 
 ## Top Video
 
+Place the sample code below in third-party creative and enable **Served Into SafeFrame**
+
 ```
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="fast"></script>
 <script>
@@ -135,13 +129,13 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 
 ### Pop-out Interstitial
 
-Place the JavaScript tag below on your site in the head or body section. **(Do not use async load or document write if you decided to put in the HTML body section.)**
+Place the JavaScript tag below on your site in the head or body section. **(Do not use async load or document write if you decided to place it in the HTML body element.)**
 
 ```
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp"></script>
 ```
 
-Before putting the sample code below into DFP Creative. Please follow the instructions in [How to complete ad tag with your Ad Slot ID] first to complete this Ad Tag.
+Before putting the sample code below into DFP Creative. Please follow the instructions in [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
 
 ```
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp-creative"></script>
@@ -175,13 +169,13 @@ slotIds: ['Place_slotId_from_DFP']
 
 ## Impressive
 
-Place the JavaScript tag below on your site in the head or body section. **(Do not use async load or document write if you decided to put in the HTML body section.)**
+Place the JavaScript tag below on your site in the head or body section. **(Do not use async load or document write if you decided to place it in the HTML body element.)**
 
 ```
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp"></script>
 ```
 
-Before putting the sample code below into DFP Creative. Please follow the instructions in [How to complete ad tag with your Ad Slot ID] first to complete this Ad Tag.
+Before putting the sample code below into DFP Creative. Please follow the instructions in  [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
 
 ```
  <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp-creative"></script>
@@ -210,7 +204,7 @@ Place the JavaScript tag below on your site in the head or body section. **(Do n
 <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp"></script>
 ```
 
-Before putting the sample code below into DFP Creative. Please follow the instructions in [How to complete ad tag with your Ad Slot ID] first to complete this Ad Tag.
+Before putting the sample code below into DFP Creative. Please follow the instructions in [How to complete ad tag with your Ad Slot ID](#how-to-complete-ad-tag-with-your-ad-slot-id) first to complete this Ad Tag.
 
 ```
  <script id="vm5ad-js-sdk" src="https://vawpro.vm5apis.com/man.js" data-mode="dfp-creative"></script>
@@ -244,3 +238,20 @@ Before putting the sample code below into DFP Creative. Please follow the instru
 
 
 
+### Get Ad Slot ID
+
+Currently, we have to use some special ways to support specific formats. To integrate those formats, you have to set your Ad Slot IDs of Ad Units in VMFive's DFP creative code.
+
+You could find Ad Slot IDs on your site or in the GPT generator
+
+1. On your site, you could find the Ad Slot ID int the integrated GPT code
+
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adslot_1.png]]
+
+2. In Ad Unit's GPT generator, you could find the Ad Slot ID in GPT code
+
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adslot_2.png]]
+
+### How to complete Ad Tag with your Ad Slot ID
+
+In some specific formats, we have to filled **slotIds** with the Ad Slot IDs of the Ad Units you want to target.
