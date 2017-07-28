@@ -1,6 +1,6 @@
 # Getting Started
 
-This section only applies to publishers insert VMFive's ad tag in their website HTML code statically. If you served ad tag through your own custom ad server or loaded VMFive's ad tag dynamically, please check the guideline in the [Custom Ad Service section](Custom Ad Service section).
+This section only applies to publishers insert VMFive's ad tag in their website HTML code statically. If you served ad tag through your own custom ad server or loaded VMFive's ad tag dynamically, please check the guideline in the [Custom Ad Service](Custom-Ad-Service) section.
 
 Currently, VMFive haven't opened dashboard to let publishers generate their own ad tag. Please choose the formats you want to integrate and try the sample codes on your side. If there's no problem with the sample integration, please contact VMFive's BD to get your own ad tags.
 
@@ -13,7 +13,7 @@ Currently, VMFive haven't opened dashboard to let publishers generate their own 
 - [Vertical Video](#vertical-video)
 
 ## Native Video
-![]()
+[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_native.png]]
 
 
 Please put the ad tag below in the position you want to show it
@@ -31,7 +31,7 @@ Demo page (mobile only): [Native Video Demo](http://ads.vmfive.com/demos/simple.
 
 ## Top Video
 
-![]()
+[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_top.png]]
 
 Please put the sample code below on the top of your site:
 
@@ -50,11 +50,11 @@ Demo page (mobile only): [Top Video Demo](http://ads.vmfive.com/demos/simple-top
 
 ## Interstitial
 
+[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_interstitial.png]]
+
 VMFived Ads provide 2 different interstitial integration heres. If you have your own custom close button and interstitial frame, please choose and put [Embedded Interstitial](#embedded-interstitial) in your frame. On the other hand, [Pop-up Interstitial](#pop-out-interstitial) will help you to show interstitial automatically with close botton.
 
 ### Pop-out Interstitial
-
-![]()
 
 You could put the sample code below on any position inside the HTML body:
 
@@ -73,8 +73,6 @@ Demo page (mobile only): [Pop-out Interstitial](http://ads.vmfive.com/demos/simp
 
 ### Embedded Interstitial
 
-![]()
-
 Please place the sample code below inside your own interstitial frame:
 
 ```
@@ -92,7 +90,7 @@ Demo page (mobile only): [Embedded Interstitial](http://ads.vmfive.com/demos/sim
 
 ## Impressive
 
-![]()
+[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_impressive.png]]
 
 Please put the sample code below in the position you want to show it:
 
@@ -111,11 +109,11 @@ Demo page (mobile only): [Impressive](http://ads.vmfive.com/demos/simple-impress
 
 ## Vertical Video
 
+[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_portrait_video.png]]
+
 VMFived Ads provide 2 different vertical video integrations here. If you have your own custom close button and interstitial frame, please choose and put [Embedded Vertical Video](#embedded-vertical-video) in your frame. On the other hand, [Pop-up Vertical Video](#pop-out-vertical-video) will help you to show interstitial automatically with close botton.
 
 ### Pop-out Vertical Video
-
-![]()
 
 You could put the sample code below on any position inside the HTML body:
 
@@ -133,8 +131,6 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 Demo page (mobile only): [Pop-out Vertical Video](http://ads.vmfive.com/demos/simple-portrait-interstitial.html)
 
 ### Embedded Vertical Video
-
-![]()
 
 Please place the sample code below inside your own interstitial frame:
 
