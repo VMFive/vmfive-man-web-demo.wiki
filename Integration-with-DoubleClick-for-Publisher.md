@@ -24,7 +24,7 @@ This section will introduce how to served VMFive Ads through DoubleClick for Pub
 
    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_1.png]]
 
-3. Input the **Code (Unique ID)** you want and filled the optional field you need
+3. Input the **Code (Unique ID)** you want and filled other optional fields you need
 
 4. Choose default size provided by DFP or input your own custom size if it was not in the list
 
@@ -52,38 +52,64 @@ This section will introduce how to served VMFive Ads through DoubleClick for Pub
 
 2. Choose Order from left menu and click **New Order**
 
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_1.png]]
 
 3. Input **Order Name** you want and choose (or create) an **Advertiser**
 
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_2.png]]
 
 4. Input the **Name of Line Item** and start setting your line item
 
-   ​
-
 5. Select **Inventory Sizes** (You could input custom size here, such as **300x200**)
 
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_3.png]]
 
 6. Set your **Delivery Type**, **Start Time**, **End Time**, **Price**, etc
 
    You could also check the reference from DFP to set your line item :[Create a line item](https://support.google.com/dfp_premium/answer/82236?hl=en)
 
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_4.png]]
 
 7. Add specific Ad Unit you want to target in **Add Targeting**
-   ​
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_5.png]]
 
 8. Click **Save**
 
-   ​
+9. Enter **Creatives** from left menu
 
-9. ​
+10. Click **Add Creative** and choose an **Advertiser**
 
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_6.png]]
 
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_7.png]]
 
+11. Choose **Third party**
 
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_8.png]]
+
+12. Place VMFive ad tag in the **Code Snippet**
+
+13. Select **Target ad unit size** of AdUnit you want to target **(Warning! Target ad unit size could not be changed once you save it!)**
+
+14. Make sure **Serve into a SafeFrame** is enable
+
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_9.png]]
+
+15. Click **Save**
+
+16. Click **Add Line Items**
+
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_10.png]]
+
+17. Select **Line Items** you want to associate
+
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_11.png]]
+
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_12.png]]
+
+18. Back to your Order and **approve** it. (Sometimes you also have to **active** your Line Item if it was inactive)
+
+19. Take a coffee and wait it for 30~60 minutes to start delivery
 
 
 
