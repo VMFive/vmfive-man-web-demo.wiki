@@ -13,8 +13,6 @@ Currently, VMFive haven't opened dashboard to let publishers generate their own 
 - [Vertical Video](#vertical-video)
 
 ## Native Video
-[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_native.png]]
-
 
 Please put the ad tag below in the position you want to show it
 
@@ -29,9 +27,11 @@ Please put the ad tag below in the position you want to show it
 
 Demo page (mobile only): [Native Video Demo](http://ads.vmfive.com/demos/simple.html) 
 
-## Top Video
 
-[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_top.png]]
+
+
+
+## Top Video
 
 Please put the sample code below on the top of your site:
 
@@ -48,9 +48,11 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab', testMode: true });
 
 Demo page (mobile only): [Top Video Demo](http://ads.vmfive.com/demos/simple-top.html)
 
-## Interstitial
 
-[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_interstitial.png]]
+
+
+
+## Interstitial
 
 VMFived Ads provide 2 different interstitial integration heres. If you have your own custom close button and interstitial frame, please choose and put [Embedded Interstitial](#embedded-interstitial) in your frame. On the other hand, [Pop-up Interstitial](#pop-out-interstitial) will help you to show interstitial automatically with close botton.
 
@@ -71,6 +73,8 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 
 Demo page (mobile only): [Pop-out Interstitial](http://ads.vmfive.com/demos/simple-interstitial.html)
 
+
+
 ### Embedded Interstitial
 
 Please place the sample code below inside your own interstitial frame:
@@ -88,9 +92,11 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 
 Demo page (mobile only): [Embedded Interstitial](http://ads.vmfive.com/demos/simple-interstitial-embedded.html)
 
-## Impressive
 
-[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_impressive.png]]
+
+
+
+## Impressive
 
 Please put the sample code below in the position you want to show it:
 
@@ -108,8 +114,6 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 Demo page (mobile only): [Impressive](http://ads.vmfive.com/demos/simple-impressive.html)
 
 ## Vertical Video
-
-[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/home/demo_portrait_video.png]]
 
 VMFived Ads provide 2 different vertical video integrations here. If you have your own custom close button and interstitial frame, please choose and put [Embedded Vertical Video](#embedded-vertical-video) in your frame. On the other hand, [Pop-up Vertical Video](#pop-out-vertical-video) will help you to show interstitial automatically with close botton.
 
@@ -129,6 +133,8 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 ```
 
 Demo page (mobile only): [Pop-out Vertical Video](http://ads.vmfive.com/demos/simple-portrait-interstitial.html)
+
+
 
 ### Embedded Vertical Video
 
