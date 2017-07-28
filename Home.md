@@ -14,6 +14,7 @@ VMFive provides many different formats for publisher :
 
 This document details the process of integrating VMFive Ads on your website. If you have any questions, don't hesitate to email us at [support@vm5.com](mailto:support@vm5.com)
 
-* Direct Integration on website
-* DoubleClick for Publisher
+* [Direct Integration on website](Direct-Integration-on-website)
+* [DoubleClick for Publisher](Integration-with-DoubleClick-for-Publisher)
 * Custom Ad Service
+
