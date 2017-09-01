@@ -10,7 +10,7 @@
 - [Portrait Video](#portrait-video)
 - [Embedded Portrait Video](#embedded-portrait-video)
 
-##Creative Settings
+## Creative Settings
 
 [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_1.png]]
 
