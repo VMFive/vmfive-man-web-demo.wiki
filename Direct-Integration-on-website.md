@@ -151,4 +151,4 @@ VM5AdSDK.init({ appKey: '58217ac44c41a3f21d1264ab' });
 <vmfive-ad-unit placement-id="597807a2098e61b339cc741e" ad-type='portraitvideo-interstitial-embedded'></vmfive-ad-unit>
 ```
 
-Demo page (mobile only): [Embedded Vertical Video]()
+Demo page (mobile only): [Embedded Vertical Video](http://ads.vmfive.com/demos/simple-portrait-interstitial-embedded.html)
