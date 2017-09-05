@@ -91,27 +91,40 @@ Get your code from [VMFive Ads Universal Code](VMFive-Ads-Universal-Code).
 
     [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_8.png]]
 
-12. Place VMFive ad tag in the **Code Snippet**
+    ​
 
-13. Select **Target ad unit size** of AdUnit you want to target **(Warning! Target ad unit size could not be changed once you save it!)**
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_1.png]]
 
-14. Make sure **Serve into a SafeFrame** is enable
+12. Set your **Creative Name**
 
-    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_9.png]]
+13. Place **VMFive Ad Universal Code** in the **Code Snippet Area**
 
-15. Click **Save**
+14. Check if **macros have been inserted** correctly
 
-16. Click **Add Line Items**
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_2.png]]
+
+15. Choose one **Target ad unit size**. (Target ad unit size could not be changed once you saved it.)
+
+16. "Serve into a SafeFrame" option depends on what type of code you used
+
+    1. If you were using **VMFive Ads Universal Code**, please **DO NOT** enable Serve into a SafeFrame.
+    2. If you were using VMFive Ads Inline Code, please make sure Serve into a SafeFrame was checked.
+
+17. Click **Add Line Items**
 
     [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_10.png]]
 
-17. Select **Line Items** you want to associate
+18. Select **Line Items** you want to associate
 
     [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_11.png]]
 
     [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_12.png]]
 
-18. Back to your Order and **approve** it. (Sometimes you also have to **active** your Line Item if it was inactive)
+19. Save
 
-19. Take a coffee and wait it for 30~60 minutes to start delivery
+20. Follow [Creative Setting](#creative-settings)
+
+21. Back to your Order and **approve** it. (Sometimes you also have to **active** your Line Item if it was inactive)
+
+22. Take a coffee and wait it for 30~60 minutes to start delivery
 

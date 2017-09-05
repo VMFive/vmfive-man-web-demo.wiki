@@ -10,29 +10,9 @@
 - [Portrait Video](#portrait-video)
 - [Embedded Portrait Video](#embedded-portrait-video)
 
-## Creative Settings
-
-[[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_1.png]]
-
-1. Set your **Creative Name**
-
-2. Place **VMFive Ad Universal Code** in the **Code Snippet Area**
-
-3. Check if **macros have been inserted** correctly
-
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_2.png]]
-
-4. Choose the **Target ad unit size**
-
-5. **DO NOT check Serve into a SafeFrame**
-
-6. Save
-
 ## Universal Sample Codes
 
 ### Top
-
-
 
 ```
 <!DOCTYPE html>
@@ -117,8 +97,6 @@
 
 
 ### Native
-
-
 
 ```
 <!DOCTYPE html>

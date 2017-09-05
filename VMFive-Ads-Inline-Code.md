@@ -10,28 +10,6 @@
 - Portrait Video (**Not support!** Please check [VMFive Ads DFP Universal Code](VMFive-Ads-Universal-Code) )
 - [Embedded Portrait Video](#embedded-portrait-video)
 
-
-
-## Creative Settings
-
-1. Set your **Creative Name**
-
-2. Place **VMFive Ad Universal Code** in the **Code Snippet Area**
-
-3. Check if **macros had been inserted** correctly
-
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_2.png]]
-
-4. Choose the **Target ad unit size**
-
-5. **Check Serve into a SafeFrame**
-
-6. Save
-
-
-
-
-
 ## Inline Sample Code
 
 ### Top
