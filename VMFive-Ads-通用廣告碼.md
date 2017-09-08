@@ -1,6 +1,6 @@
-# VMFive Ads DFP Universal Code
+# VMFive Ads DFP 通用廣告碼
 
-## Get sample code for your placement
+## 按照格式選取廣告碼類型
 
 - [Top](#top)
 - [Native](#native)
@@ -10,7 +10,7 @@
 - [Portrait Video](#portrait-video)
 - [Embedded Portrait Video](#embedded-portrait-video)
 
-## Universal Sample Codes
+## VMFive Ads DFP 通用範例廣告碼
 
 ### Top
 

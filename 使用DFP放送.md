@@ -8,9 +8,9 @@
   - [廣告放送](#deliver-vmfive-ads)
 
 
-## 取得範例程式碼
+## 取得範例廣告代碼
 
-請從 [VMFive Ads Universal Code](VMFive-Ads-Universal-Code) 中取得適用於DFP的範例程式碼 (若需要使用SafeFrame進行投放，請參考 [VMFive Ads Inline Code](VMFive-Ads-Inline-Code)，建議預設使用VMFive Ads Universal Code)
+請從 [VMFive Ads Universal Code](VMFive-Ads-通用廣告代碼) 中取得適用於DFP的範例廣告代碼（若需要使用SafeFrame進行投放，請參考 [VMFive Ads Inline Code](VMFive-Ads-Inline-廣告代碼)，建議預設使用VMFive Ads Universal Code）
 
 # 如何使用DFP放送VMFive Ads
 
@@ -75,9 +75,9 @@
 
 10. 從左側功能欄選擇**廣告素材**，點擊**新增廣告素材**
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_6.png]]
+  [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_6.png]]
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_7.png]]
+  [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_7.png]]
 
 11. 選擇**廣告客戶**，並且選擇**第三方**素材
 
@@ -87,7 +87,7 @@
 
     [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_1.png]]
 
-12. 設定**廣告素材名稱**，將**VMFive Ads廣告程式碼**置入**程式碼片段**
+12. 設定**廣告素材名稱**，將**VMFive Ads廣告代碼**置入**程式碼片段**
 
 13. 確認**巨集插入成功**
 
@@ -95,7 +95,7 @@
 
 14. 選擇**指定廣告單元大小**（注意，儲存之後不得再修改）
 
-15. 請根據以下狀況，選擇**放送到SafeFrame**的設定
+15. 請根據選用的廣告代碼類型，選擇不同的**放送到SafeFrame**設定
 
     1. 使用VMFive Ads Universal Code，**請勿勾選放送到SafeFrame**
     2. 使用VMFive Ads Inline Code，**請勾選放送到SafeFrame**

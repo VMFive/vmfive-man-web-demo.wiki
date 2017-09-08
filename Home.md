@@ -1,5 +1,7 @@
 ## Welcome to the VMFive Ads wiki!
 
+台灣中文版本請參考：[中文版](首頁)
+
 VMFive provides many different formats for publisher :
 
 |               Native Video               |                Top Video                 |

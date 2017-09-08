@@ -1,6 +1,6 @@
-# VMFive Ads DFP Safeframe Inline Code
+# VMFive Ads DFP SafeFrame Inline 廣告代碼
 
-## Get sample code for your placement
+## 根據格式選取範例廣告代碼
 
 - [Top](#top)
 - [Native](#native)
@@ -10,7 +10,7 @@
 - Portrait Video (**Not support!** Please check [VMFive Ads DFP Universal Code](VMFive-Ads-Universal-Code) )
 - [Embedded Portrait Video](#embedded-portrait-video)
 
-## Inline Sample Code
+## Inline 範例廣告代碼
 
 ### Top
 
