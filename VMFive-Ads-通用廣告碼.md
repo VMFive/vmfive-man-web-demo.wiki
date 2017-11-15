@@ -29,10 +29,12 @@
    var creativeID = parseInt("%ecid!"),
        dfpSlotWidth = parseInt("%%WIDTH%%"),
        dfpSlotHeight = parseInt("%%HEIGHT%%"),
+       isRender = 0,
        slotEl;
 
    window.top.googletag.pubads().addEventListener('slotRenderEnded', function(event) {
 
+	 if (isRender === 1) return;
      if (!(event.creativeId === creativeID || (event.isEmpty === false && event.creativeId === null))) return;
      if (!(event.sourceAgnosticCreativeId === creativeID || (event.isEmpty === false && event.sourceAgnosticCreativeId === null))) return;
 
@@ -45,6 +47,7 @@
      createAdUnit(window.top.document, slotEl);
      loadScripts(window.top.document);
      registerSDKReadyCallback(window.top);
+     isRender = 1;
    });
 
    function createManJsAnchor(document, el) {
@@ -113,10 +116,12 @@
    var creativeID = parseInt("%ecid!"),
        dfpSlotWidth = parseInt("%%WIDTH%%"),
        dfpSlotHeight = parseInt("%%HEIGHT%%"),
+       isRender = 0,
        slotEl;
 
    window.top.googletag.pubads().addEventListener('slotRenderEnded', function(event) {
 
+     if (isRender === 1) return;
      if (!(event.creativeId === creativeID || (event.isEmpty === false && event.creativeId === null))) return;
      if (!(event.sourceAgnosticCreativeId === creativeID || (event.isEmpty === false && event.sourceAgnosticCreativeId === null))) return;
 
@@ -129,6 +134,8 @@
      createAdUnit(window.top.document, slotEl);
      loadScripts(window.top.document);
      registerSDKReadyCallback(window.top);
+
+     isRender = 1;
    });
 
    function createManJsAnchor(document, el) {
@@ -197,10 +204,12 @@
    var creativeID = parseInt("%ecid!"),
        dfpSlotWidth = parseInt("%%WIDTH%%"),
        dfpSlotHeight = parseInt("%%HEIGHT%%"),
+       isRender = 0,
        slotEl;
 
    window.top.googletag.pubads().addEventListener('slotRenderEnded', function(event) {
 
+     if (isRender === 1) return;
      if (!(event.creativeId === creativeID || (event.isEmpty === false && event.creativeId === null))) return;
      if (!(event.sourceAgnosticCreativeId === creativeID || (event.isEmpty === false && event.sourceAgnosticCreativeId === null))) return;
 
@@ -213,6 +222,7 @@
      createAdUnit(window.top.document, slotEl);
      loadScripts(window.top.document);
      registerSDKReadyCallback(window.top);
+     isRender = 1;
    });
 
    function createManJsAnchor(document, el) {
@@ -281,10 +291,12 @@
    var creativeID = parseInt("%ecid!"),
        dfpSlotWidth = parseInt("%%WIDTH%%"),
        dfpSlotHeight = parseInt("%%HEIGHT%%"),
+       isRender = 0,
        slotEl;
 
    window.top.googletag.pubads().addEventListener('slotRenderEnded', function(event) {
 
+     if (isRender === 1) return;
      if (!(event.creativeId === creativeID || (event.isEmpty === false && event.creativeId === null))) return;
      if (!(event.sourceAgnosticCreativeId === creativeID || (event.isEmpty === false && event.sourceAgnosticCreativeId === null))) return;
 
@@ -297,6 +309,7 @@
      createAdUnit(window.top.document, slotEl);
      loadScripts(window.top.document);
      registerSDKReadyCallback(window.top);
+     isRender = 1;
    });
 
    function createManJsAnchor(document, el) {
@@ -365,10 +378,12 @@
    var creativeID = parseInt("%ecid!"),
        dfpSlotWidth = parseInt("%%WIDTH%%"),
        dfpSlotHeight = parseInt("%%HEIGHT%%"),
+       isRender = 0,
        slotEl;
 
    window.top.googletag.pubads().addEventListener('slotRenderEnded', function(event) {
 
+     if (isRender === 1) return;
      if (!(event.creativeId === creativeID || (event.isEmpty === false && event.creativeId === null))) return;
      if (!(event.sourceAgnosticCreativeId === creativeID || (event.isEmpty === false && event.sourceAgnosticCreativeId === null))) return;
 
@@ -381,6 +396,7 @@
      createAdUnit(window.top.document, slotEl);
      loadScripts(window.top.document);
      registerSDKReadyCallback(window.top);
+     isRender = 1;
    });
 
    function createManJsAnchor(document, el) {
@@ -449,10 +465,12 @@
    var creativeID = parseInt("%ecid!"),
        dfpSlotWidth = parseInt("%%WIDTH%%"),
        dfpSlotHeight = parseInt("%%HEIGHT%%"),
+       isRender = 0,
        slotEl;
 
    window.top.googletag.pubads().addEventListener('slotRenderEnded', function(event) {
 
+     if (isRender === 1) return;
      if (!(event.creativeId === creativeID || (event.isEmpty === false && event.creativeId === null))) return;
      if (!(event.sourceAgnosticCreativeId === creativeID || (event.isEmpty === false && event.sourceAgnosticCreativeId === null))) return;
 
@@ -465,6 +483,7 @@
      createAdUnit(window.top.document, slotEl);
      loadScripts(window.top.document);
      registerSDKReadyCallback(window.top);
+     isRender = 1;
    });
 
    function createManJsAnchor(document, el) {
@@ -533,10 +552,12 @@
    var creativeID = parseInt("%ecid!"),
        dfpSlotWidth = parseInt("%%WIDTH%%"),
        dfpSlotHeight = parseInt("%%HEIGHT%%"),
+       isRender = 0,
        slotEl;
 
    window.top.googletag.pubads().addEventListener('slotRenderEnded', function(event) {
 
+     if (isRender === 1) return;
      if (!(event.creativeId === creativeID || (event.isEmpty === false && event.creativeId === null))) return;
      if (!(event.sourceAgnosticCreativeId === creativeID || (event.isEmpty === false && event.sourceAgnosticCreativeId === null))) return;
 
@@ -549,6 +570,7 @@
      createAdUnit(window.top.document, slotEl);
      loadScripts(window.top.document);
      registerSDKReadyCallback(window.top);
+     isRender = 1;
    });
 
    function createManJsAnchor(document, el) {
