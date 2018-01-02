@@ -16,82 +16,79 @@
 
 ## 建立廣告空間
 
-1. 登入DFP並前往**廣告空間**
+1. 登入DFP廣告管理系統並在左側選單點選**廣告空間**
 
-2. 點選新增廣告單元，並選擇廣告單元層級
+2. 點選**廣告單元**，並點選**新增廣告單元**
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_1.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_1_zh-tw.png]]
 
 3. 輸入**代號**（必須是唯一的），並填上其他需要的選填項目
 
 4. 選擇DFP預設的大小，若沒有在預設大小列表上，可以使用輸入的方式客製化廣告單元大小（例如輸入100x100）
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_2.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_2_zh-tw.png]]
 
 5. 點選**儲存**
 
-6. 選擇建立的**廣告單元**，點選右側的產生**廣告代碼**
+6. 選擇建立的**廣告單元**，點選右側的**產生廣告代碼**
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_3_1_zh-tw.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_3_2_zh-tw.png]]
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_3.png]]
-
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_4.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_4_zh-tw.png]]
 
 7. 依照需求選擇**啟用單一請求**或**收合空白的div**
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_5.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_5_zh-tw.png]]
 
 8. 取得你的**GPT代碼**
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_6.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/adunit_6_zh-tw.png]]
 
 ## 放送VMFive Ads
 
-1. 登入DFP並前往**廣告放送**
+1. 登入DFP廣告管理系統並在左側選單點選**廣告放送**
 
-2. 從右側選擇訂單項目，並點選**新增訂單**
+2. 點選**訂單**，並點選**新增訂單**
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_1.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_1_zh-tw.png]]
 
 3. 輸入訂單**名稱**與選擇**廣告客戶**（若廣告客戶不存在，可使用**新增公司**來增加廣告客戶）
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_2.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_2_zh-tw.png]]
 
 4. 向下進入**新增委刊項**區塊，輸入委刊項**名稱**
 
 5. 選擇**廣告空間大小**（若不存在DFP預設大小上，可以使用直接輸入客製化大小，例如輸入100x100）
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_3.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_3_zh-tw.png]]
 
 6. 選填其他項目
 
-7. 向下進入放送設定，設定**類型**（建議使用standard或包板），**開始時間**，**結束時間**，**價格**等欄位。接著調整投放速度（建議使用**平均放送**），廣告素材顯示數量（建議使用**僅限一個**）。若需要其他細部設定，請閱讀DFP的參考資[建立委刊項](https://support.google.com/dfp_premium/answer/82236?hl=tw)或與VMFive技術支援聯繫。
+7. 向下進入放送設定，設定**類型**（建議使用**包量**或**包版**）、**開始時間**、**結束時間**、**數量**、**費率**等欄位。接著調整**投放速度**（建議使用**平均放送**）、**多媒體廣告素材**顯示數量（建議使用**僅限一個**）。若需要其他細部設定，請閱讀DFP的參考資[建立委刊項](https://support.google.com/dfp_premium/answer/82236?hl=tw)或與VMFive技術支援聯繫。
 
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_4.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_4_zh-tw.png]]
 
 8. 選擇投放的**廣告單元**
-   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_5.png]]
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_5_zh-tw.png]]
 
-9. **點選儲存**
+9. 點選**儲存**
 
 10. 從左側功能欄選擇**廣告素材**，點擊**新增廣告素材**
 
-  [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_6.png]]
+  [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_6_zh-tw.png]]
 
-  [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_7.png]]
+  [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_7_zh-tw.png]]
 
 11. 選擇**廣告客戶**，並且選擇**第三方**素材
 
-    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_8.png]]
-
-    ​
-
-    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_1.png]]
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_8_zh-tw.png]]
 
 12. 設定**廣告素材名稱**，將**VMFive Ads廣告代碼**置入**程式碼片段**
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_1_zh-tw.png]]
 
 13. 確認**巨集插入成功**
 
-    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_2.png]]
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/creative_2_zh-tw.png]]
 
 14. 選擇**指定廣告單元大小**（注意，儲存之後不得再修改）
 
@@ -102,17 +99,17 @@
 
 16. 儲存後，進入**關聯**分頁，並點選**新增項目**
 
-    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_10.png]]
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_10_zh-tw.png]]
 
 17. 選擇想要關聯的**訂單**或**委刊項**
 
-    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_11.png]]
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_11_zh-tw.png]]
 
-    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_12.png]]
+    [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/deliver_12_zh-tw.png]]
 
-18. 儲存
+18. 點選**儲存**
 
-19. 回到對應的**訂單**，選擇**核准**（注意，有時委刊項在核准後會處在inactive狀態，需要手動啟動）
+19. 回到對應的**訂單**，選擇**核准**（注意，有時委刊項在核准後會處在無效狀態，需要手動啟動）
 
 20. 等待30-60分鐘讓新建的訂單生效
 
