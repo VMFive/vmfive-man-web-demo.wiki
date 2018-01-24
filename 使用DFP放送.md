@@ -6,6 +6,7 @@
 - [如何使用DFP放送VMFive Ads廣告程式碼](#how-to-use-dfp-to-serve-vmfive-ads)
   - [建立廣告空間](#建立廣告空間)
   - [廣告放送](#放送VMFive-Ads)
+- [取得預覽頁](#取得預覽頁)
 
 
 ## 取得範例廣告代碼
@@ -113,3 +114,15 @@
 
 20. 等待30-60分鐘讓新建的訂單生效
 
+
+## 取得預覽頁
+
+1. 登入DFP廣告管理系統並在左側選單點選**廣告放送**
+2. 點選**委刊項**，並選擇想要產生預覽的委刊項
+3. 點擊**廣告**頁籤，並點選想要產生預覽的**廣告素材**
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/generate_preview_page_1_zh-tw.png]]
+4. 進到**廣告素材**的頁面後，點選**預覽**頁籤，並點選**在網站上預覽**，會跳出**在實際網站中預覽**的對話框。
+5. 在**網站網址**中放入會使用到該廣告素材的網頁。
+6. 點擊**顯示預覽網址**。
+7. 在**預覽網址**內的就是**預覽頁**囉！
+   [[https://github.com/VMFive/vmfive-man-web-demo/blob/gh-pages/images/guideimages/dfp/generate_preview_page_2_zh-tw.png]]
